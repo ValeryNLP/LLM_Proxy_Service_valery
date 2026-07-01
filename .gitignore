@@ -1,0 +1,29 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite
+*.db
+
+# Virtual environments
+.venv/
+venv/
+
+# uv
+.python-version
+
+# IDE — PyCharm
+.idea/
+
+# IDE — VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
